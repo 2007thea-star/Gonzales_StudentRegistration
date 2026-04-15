@@ -1,0 +1,86 @@
+[
+  {
+    "StudentId": 0,
+    "FirstName": "dsds",
+    "LastName": "ss",
+    "MiddleInitial": "s",
+    "Birthdate": "2026-04-15",
+    "Gender": "",
+    "Address": "ss",
+    "Course": "",
+    "Year": "s",
+    "ImageData": null
+  },
+  {
+    "StudentId": 0,
+    "FirstName": "dsd",
+    "LastName": "sdsd",
+    "MiddleInitial": "dsds",
+    "Birthdate": "2026-04-15",
+    "Gender": "",
+    "Address": "ds",
+    "Course": "",
+    "Year": "dsfd",
+    "ImageData": null
+  },
+  {
+    "StudentId": 0,
+    "FirstName": "chsgd",
+    "LastName": "dsd",
+    "MiddleInitial": "s",
+    "Birthdate": "2026-04-15",
+    "Gender": "",
+    "Address": "s",
+    "Course": "",
+    "Year": "d",
+    "ImageData": null
+  },
+  {
+    "StudentId": 0,
+    "FirstName": "fgd",
+    "LastName": "fgh",
+    "MiddleInitial": "hf",
+    "Birthdate": "2026-04-15",
+    "Gender": "Female",
+    "Address": "ry",
+    "Course": "BSIT",
+    "Year": "tytydytf",
+    "ImageData": null
+  },
+  {
+    "StudentId": 0,
+    "FirstName": "hg",
+    "LastName": "hbhv",
+    "MiddleInitial": "h",
+    "Birthdate": "2026-04-15",
+    "Gender": "Female",
+    "Address": "hgh",
+    "Course": "BSME",
+    "Year": "1st Year",
+    "ImageData": null
+  },
+  {
+    "StudentId": 0,
+    "FirstName": "Mary Althea",
+    "LastName": "a",
+    "MiddleInitial": "s",
+    "Birthdate": "2026-04-15",
+    "Gender": "Female",
+    "Address": "sas",
+    "Course": "BSIT",
+    "Year": "1st Year",
+    "ImageData": null
+  },
+  {
+    "StudentId": 0,
+    "FirstName": "trishia",
+    "LastName": "morados",
+    "MiddleInitial": "T",
+    "Birthdate": "2026-04-15",
+    "Gender": "Female",
+    "Address": "fdsfd",
+    "Course": "BSIT",
+    "Year": "1st Year",
+    "ImageData": null
+  }
+]

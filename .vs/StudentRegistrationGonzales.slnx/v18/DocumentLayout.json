@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mary Althea Gonzales\\source\\repos\\StudentRegistrationGonzales\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA4DDD9-ABCF-C156-6B37-D871B1F3127C}|StudentRegistrationGonzales\\StudentRegistrationGonzales.csproj|c:\\users\\mary althea gonzales\\source\\repos\\studentregistrationgonzales\\studentregistrationgonzales\\studentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA4DDD9-ABCF-C156-6B37-D871B1F3127C}|StudentRegistrationGonzales\\StudentRegistrationGonzales.csproj|solutionrelative:studentregistrationgonzales\\studentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\Mary Althea Gonzales\\source\\repos\\StudentRegistrationGonzales\\StudentRegistrationGonzales\\StudentRegistration.cs",
+              "RelativeDocumentMoniker": "StudentRegistrationGonzales\\StudentRegistration.cs",
+              "ToolTip": "C:\\Users\\Mary Althea Gonzales\\source\\repos\\StudentRegistrationGonzales\\StudentRegistrationGonzales\\StudentRegistration.cs",
+              "RelativeToolTip": "StudentRegistrationGonzales\\StudentRegistration.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAAAL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T08:01:43.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
